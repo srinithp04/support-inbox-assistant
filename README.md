@@ -21,7 +21,19 @@ For a fresh clone without the local runtime, set `$Python = "python"` or use the
 .\.venv\Scripts\python.exe -m pytest
 ```
 
-The default input is `examples/synthetic-inbox.json`, a fictional sample. Results are written to `output/results.json` and `output/summary.txt`. Use `--input` and `--output` to select other paths. The application uses only the standard library.
+The default input is `examples/synthetic-inbox.json`, the public 11-email fictional sample. Results are written to `output/results.json` and `output/summary.txt`. Use `--input` and `--output` to select other paths. The application uses only the standard library.
+
+## Private original evaluation
+
+The original client inbox was evaluated separately. If you have the original dataset locally, run
+
+```powershell
+.\.venv\Scripts\python.exe -m support_inbox.app --input data/client-inbox.json --output output/original-evaluation
+```
+
+The verified evaluation processed **24 emails** and produced **24 unique results**, including **8 draft replies** and **16 human-review cases**. All **10 tests passed**.
+
+The original dataset and individual evaluation outputs are intentionally excluded from the public repository. Only aggregate evaluation results are published.
 
 ## Structure
 

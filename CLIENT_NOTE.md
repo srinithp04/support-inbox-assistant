@@ -1,6 +1,6 @@
 # Support Inbox Assistant
 
-We built a local support inbox assistant that reads the supplied dataset without changing the source records. It processes all 24 emails and produces a review summary and draft replies.
+We built a local support inbox assistant that reads the supplied dataset without changing the source records. The separately verified private evaluation processed all 24 emails and produced a review summary and draft replies.
 
 The assistant matches ticket references to the service export, classifies messages by intent and priority, and prepares factual drafts where the recorded ticket information supports a response. It routes sensitive, urgent, uncertain and non-service cases for human review.
 
