@@ -1,0 +1,81 @@
+{
+  "about": "Entirely fictional examples created for this repository.",
+  "inbox": [
+    {
+      "id": "demo01",
+      "received": "2026-02-09T09:00:00+00:00",
+      "subject": "Service status",
+      "body": "Morgan Example asks for the status of SR-58201."
+    },
+    {
+      "id": "demo02",
+      "received": "2026-02-09T09:10:00+00:00",
+      "subject": "Visit date",
+      "body": "Please share the visit date for sr 58202."
+    },
+    {
+      "id": "demo03",
+      "received": "2026-02-09T09:20:00+00:00",
+      "subject": "Status update",
+      "body": "Any update on SR-58203?"
+    },
+    {
+      "id": "demo04",
+      "received": "2026-02-09T09:30:00+00:00",
+      "subject": "Status",
+      "body": "Please check SR-5820."
+    },
+    {
+      "id": "demo05",
+      "received": "2026-02-09T09:40:00+00:00",
+      "subject": "Visit date",
+      "body": "When is SR-58999 scheduled?"
+    },
+    {
+      "id": "demo06",
+      "received": "2026-02-09T09:50:00+00:00",
+      "subject": "Technician visit",
+      "body": "When will the technician visit for SR-58204?"
+    },
+    {
+      "id": "demo07",
+      "received": "2026-02-09T10:00:00+00:00",
+      "subject": "Burning smell",
+      "body": "The toaster had a burning smell. Is it safe to use?"
+    },
+    {
+      "id": "demo08",
+      "received": "2026-02-09T10:10:00+00:00",
+      "subject": "Identity document",
+      "body": "Taylor Fiction, taylor@example.invalid, supplied a dummy Aadhaar 0000 0000 0000 for SR-58205. Call +1 202 555 0142."
+    },
+    {
+      "id": "demo09",
+      "received": "2026-02-09T10:20:00+00:00",
+      "subject": "Cancel request",
+      "body": "Please cancel SR-58201."
+    },
+    {
+      "id": "demo10",
+      "received": "2026-02-09T10:30:00+00:00",
+      "subject": "Refund",
+      "body": "When will I get my refund?"
+    },
+    {
+      "id": "demo11",
+      "received": "2026-02-09T10:40:00+00:00",
+      "subject": "Status of two visits",
+      "body": "Please check SR-58201 and SR-58202."
+    }
+  ],
+  "open_tickets_export": {
+    "exported_at": "2026-02-09T08:00:00+00:00",
+    "tickets": [
+      {"ticket": "SR-58201", "product": "Desk fan", "status": "scheduled", "visit_date": "2026-02-10", "slot": "09:00-12:00"},
+      {"ticket": "SR-58202", "product": "Coffee maker", "status": "scheduled", "visit_date": "2026-02-11", "slot": "13:00-16:00"},
+      {"ticket": "SR-58203", "product": "Air purifier", "status": "awaiting_part", "visit_date": null, "slot": null},
+      {"ticket": "SR-58204", "product": "Toaster", "status": "unassigned", "visit_date": null, "slot": null},
+      {"ticket": "SR-58205", "product": "Desk lamp", "status": "awaiting_documents", "visit_date": null, "slot": null}
+    ]
+  }
+}
